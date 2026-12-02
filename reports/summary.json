@@ -1,12 +1,12 @@
 {
-  "ai_queue": 0,
+  "ai_queue": 175,
   "baseline": 0,
   "changed": 0,
   "checked": 175,
-  "checked_at": "2026-12-01T23:53:21.169578+00:00",
+  "checked_at": "2026-12-02T02:22:52.181522+00:00",
   "fetch_failures": 0,
   "link_issues": 0,
-  "mode": "daily",
+  "mode": "monthly",
   "risk_counts": {
     "critical": 0,
     "high": 0,
