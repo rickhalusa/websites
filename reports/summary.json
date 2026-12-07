@@ -3,10 +3,10 @@
   "baseline": 0,
   "changed": 0,
   "checked": 175,
-  "checked_at": "2026-12-06T14:42:41.212650+00:00",
+  "checked_at": "2026-12-07T17:00:12.178220+00:00",
   "fetch_failures": 0,
   "link_issues": 0,
-  "mode": "weekly",
+  "mode": "daily",
   "risk_counts": {
     "critical": 0,
     "high": 0,
