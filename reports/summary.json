@@ -1,18 +1,18 @@
 {
-  "ai_queue": 56,
+  "ai_queue": 62,
   "baseline": 0,
-  "changed": 56,
+  "changed": 62,
   "checked": 175,
-  "checked_at": "2026-12-10T20:53:52.154999+00:00",
+  "checked_at": "2026-12-11T21:58:40.449452+00:00",
   "fetch_failures": 0,
   "link_issues": 0,
   "mode": "daily",
   "risk_counts": {
     "critical": 0,
-    "high": 1,
+    "high": 0,
     "low": 0,
-    "medium": 55
+    "medium": 62
   },
-  "unchanged": 119,
+  "unchanged": 113,
   "urls_in_sitemap": 175
 }
