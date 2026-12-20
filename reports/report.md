@@ -1,6 +1,6 @@
 # Cleanwin Änderungsbericht
 
-Modus daily
+Modus weekly
 URLs in Sitemap 175
 Geprüft 175
 Unverändert 175
